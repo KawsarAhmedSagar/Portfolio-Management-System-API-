@@ -1,0 +1,2 @@
+-- Not used any more: menus come from UNIT.MENU / USER_MENU / USER_PROJECT
+-- (like Fixed Income Receivable). Use 04_check_menus.sql instead. You can delete this file.

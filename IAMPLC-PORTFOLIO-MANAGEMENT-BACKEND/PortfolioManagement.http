@@ -1,0 +1,19 @@
+@Host = http://localhost:5238
+
+### Login (returns token)
+POST {{Host}}/api/auth/login
+Content-Type: application/json
+
+{
+  "userId": "your.user.id",
+  "password": "your-password",
+  "projectId": 0
+}
+
+### Project info (paste the token from login)
+GET {{Host}}/api/users/project?projectId=0
+Authorization: Bearer <token>
+
+### Menus for the logged-in user
+GET {{Host}}/api/users/menus?userId=your.user.id&projectId=0
+Authorization: Bearer <token>
